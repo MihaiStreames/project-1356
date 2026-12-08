@@ -11,7 +11,7 @@
 
 <footer class="footer">
   <a
-    href="https://github.com/MihaiStreames/Project1356"
+    href="https://github.com/MihaiStreames/project-1356"
     onclick={handleFooterClick}
     rel="noopener noreferrer"
     target="_blank"

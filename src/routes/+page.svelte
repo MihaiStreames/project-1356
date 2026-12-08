@@ -123,11 +123,11 @@
     property="og:description"
   />
   <meta
-    content="https://mihaistreames.github.io/Project1356/"
+    content="https://mihaistreames.github.io/project-1356/"
     property="og:url"
   />
   <meta
-    content="https://mihaistreames.github.io/Project1356/og-image.png"
+    content="https://mihaistreames.github.io/project-1356/og-image.png"
     property="og:image"
   />
   <meta content="1200" property="og:image:width" />
@@ -143,13 +143,13 @@
   />
   <meta
     name="twitter:image"
-    content="https://mihaistreames.github.io/Project1356/og-image.png"
+    content="https://mihaistreames.github.io/project-1356/og-image.png"
   />
 
   <!-- discord uses OG tags primarily, theme-color helps with embed accent -->
   <meta name="theme-color" content="#ffd166" />
 
-  <link href="https://mihaistreames.github.io/Project1356/" rel="canonical" />
+  <link href="https://mihaistreames.github.io/project-1356/" rel="canonical" />
 </svelte:head>
 
 <Ambient />

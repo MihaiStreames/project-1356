@@ -3,8 +3,8 @@
 A community countdown website where participants commit to 6 life-changing goals over 1,356 days. Built with [SvelteKit](https://svelte.dev/docs/kit) and [Firebase](https://firebase.google.com/).
 
 [![Svelte](https://img.shields.io/badge/5-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev)
-[![Countdown Started](https://img.shields.io/badge/Countdown-Started%20Jan%207%2C%202026-ffd166?style=modern&logo=firebase&logoColor=white)](https://mihaistreames.github.io/project-1356/)
-[![Deploy](https://github.com/MihaiStreames/project-1356/actions/workflows/deploy.yml/badge.svg)](https://github.com/MihaiStreames/project-1356/actions/workflows/deploy.yml)
+[![Countdown](https://img.shields.io/badge/countdown-started%20jan%207%2C%202026-ffd166?logo=firebase&logoColor=white)](https://mihaistreames.github.io/project-1356/)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/MihaiStreames/project-1356/deploy.yml?branch=master&label=deploy)](https://github.com/MihaiStreames/project-1356/actions/workflows/deploy.yml)
 [![License](https://img.shields.io/github/license/MihaiStreames/project-1356?label=license)](LICENSE)
 
 ## About

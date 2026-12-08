@@ -2,9 +2,10 @@
 
 A community countdown website where participants commit to 6 life-changing goals over 1,356 days. Built with [SvelteKit](https://svelte.dev/docs/kit) and [Firebase](https://firebase.google.com/).
 
-[![Countdown Started](https://img.shields.io/badge/Countdown-Started%20Jan%207%2C%202026-ffd166?style=modern&logo=firebase&logoColor=white)](https://mihaistreames.github.io/Project1356/)
-[![Deploy](https://github.com/MihaiStreames/Project1356/actions/workflows/deploy.yml/badge.svg)](https://github.com/MihaiStreames/Project1356/actions/workflows/deploy.yml)
-[![License](https://img.shields.io/github/license/MihaiStreames/Project1356)](LICENSE)
+[![Svelte](https://img.shields.io/badge/5-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev)
+[![Countdown Started](https://img.shields.io/badge/Countdown-Started%20Jan%207%2C%202026-ffd166?style=modern&logo=firebase&logoColor=white)](https://mihaistreames.github.io/project-1356/)
+[![Deploy](https://github.com/MihaiStreames/project-1356/actions/workflows/deploy.yml/badge.svg)](https://github.com/MihaiStreames/project-1356/actions/workflows/deploy.yml)
+[![License](https://img.shields.io/github/license/MihaiStreames/project-1356?label=license)](LICENSE)
 
 ## About
 
@@ -16,7 +17,7 @@ Later I rewrote the whole thing using SvelteKit, as a training project.
 
 Shame the guy who runs the Instagram account never showed the site to anyone, so it mostly ended up as a personal countdown with a community shape (shoutout to my friends who joined!).
 
-Live at [mihaistreames.github.io/Project1356](https://mihaistreames.github.io/Project1356).
+Live at [mihaistreames.github.io/project-1356](https://mihaistreames.github.io/project-1356).
 
 ## The Rules
 
